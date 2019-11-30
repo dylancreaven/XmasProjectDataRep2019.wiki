@@ -25,4 +25,4 @@ There is a form here with 4 different fields for you to input a Name, Date of Bi
 Very similar to the create patient in layout with the 4 different fields for you to input a Name, Date of Birth, Place of Birth and picture for your patient but this time it will use the ID of the patient (ID automatically created by database when a new patient is added) and will change the details of the patient selected to the details inputted by the user.
 
 ## App.js
-in the app.js file I have inserted a navbar to be at the top of every component. It has a logo in the top left (logo of University Hospital Galway) with a home button and a patientsList button to go to the home/patientsList component from any other component in the project. I have also declared the url pathnames to get to any of the components.
+In the app.js file I have inserted a navbar to be at the top of every component. It has a logo in the top left (logo of University Hospital Galway) with a home button and a patientsList button to go to the home/patientsList component from any other component in the project. I have also declared the url pathnames to get to any of the components.
